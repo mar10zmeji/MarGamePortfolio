@@ -28,6 +28,16 @@ body {
     box-shadow: 10px 10px rgb(27, 34, 71);
 }
 
+#current {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 20px;
+    margin: 20px;
+    background-color: rgb(150, 166, 188);
+    border-radius: 5%;
+    box-shadow: 10px 10px rgb(27, 34, 71);
+}
+
+
 #intro p {
     margin: 20px;
 }
@@ -83,7 +93,6 @@ li {
 
 #linkBtns {
     display: flex;
-    height: 75vh;
     width: 75vw;
     gap: 8%;
     margin-left: 20vw;
@@ -103,3 +112,5 @@ li {
     border-color: rgb(76, 112, 242);
     border-width: 10px;
 }
+
+#nnRun {display: flex; gap: 10px; overflow-x: scroll; height: 250px;}

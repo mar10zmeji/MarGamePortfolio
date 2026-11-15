@@ -8,6 +8,8 @@ let descs = {
     utts: "My entry for TRIA's fifth map competition; It is currently a finalist along with eleven others, and individual placements are yet to be announced. Heavily based on Tatooine from the Star Wars franchise.",
     av: "Released in wave 2 of TRIA's Onboarding Project (See Solarpunk Sanctuary); Built to be a megastructure where the main mechanics on display are TRIA's orbs and jetstreams, along with simple swimming.",
     ssanc: "Released in wave 1 of TRIA's Onboarding Project, a collection of maps created to assist beginner players in getting acquianted with the game and its complex array of mechanics. This map mainly features simple parkour and low-stakes introductions to the Orb mechanic.",
+    col: "Vendicare is an assymmetrical horor game on Roblox, and they asked me to make a few maps for the game. Only one is fully completed and showcased so far, the Rose Colosseum, an arena for the Killer Royale gamemode. ",
+    savP: "A small showcase experience created in about 3.5 hours; It is a simple practice in modeling, terrain-ing and experience design. It is intended to be a quiet peak to relax on, with an elevated path to the top."
 
 
 
@@ -23,18 +25,44 @@ let images = {
     utts: "<img src='../images/utts1.png'><img src='../images/utts2.png'><img src='../images/uttsEv.gif'><img src='../images/utts3.png'><img src='../images/utts4.png'><img src='../images/uttsB1.png'><img src='../images/uttsB.png'><img src='../images/uttsB2.png'><img src='../images/uttsB3.png'>",
     av: "<img src='../images/av1.png'><img src='../images/av2.png'><img src='../images/av3.png'><img src='../images/av4.png'><img src='../images/av5.png'>",
     ssanc: "<img src='../images/ssanc1.png'><img src='../images/ssanc1.png'><img src='../images/ssanc3.png'><img src='../images/ssanc4.png'>",
+    col: "<img src='../images/col1.png'><img src='../images/col2.png'>",
+    savP: "<img src='../images/sp1.png'><img src='../images/sp2.png'><img src='../images/sp3.png'><img src='../images/sp4.png'>"
+
+};
+
+let links = {
+    irid: "https://youtu.be/PqMuUkwSvZI?t=30",
+    bot: "https://youtu.be/-qdmtKWj9AI?t=8",
+    avm: "https://youtu.be/ffpVHKWHQhs",
+    castle: "",
+    cord: "https://youtu.be/OD7WRl-59C4",
+    ruin: "https://youtu.be/XTIEOTWWmK0",
+    utts: "https://youtu.be/z8UI05iTGm8",
+    av: "https://youtu.be/gmbI-iAsaZg",
+    ssanc: "https://youtu.be/1-ggs9nghQg",
+    col: "",
+    savP: "https://www.roblox.com/games/81206146874118",
 
 };
 
 let gallery;
 
-function updateSec(mapN, mapD, mapArr) {
+function updateSec(mapN, mapD, mapArr, link) {
 
 
     $("#gal").empty();
     $("#mapN").text(mapN);
     $("#desc").text(mapD);
     $("#gal").append(mapArr);
+    if (link != "https://www.roblox.com/games/81206146874118" && link != "") {
+         $("#link").attr("href", link);
+         $("#link").text("Playthrough");
+    }
+    else if (link == "https://www.roblox.com/games/81206146874118") {
+        $("#link").attr("href", link);
+        $("#link").text("Game Link");
+    }
+   
     gallery = $("#gal").children();
     console.log(gallery);
     $(gallery).on("click", function () {
@@ -50,7 +78,7 @@ $("button").on("click", function () {
     let thi = this
     if (thi != $("#backBtn")) {
         let thID = thi.id
-        updateSec($(thi).find("p").text(), descs[thID], images[thID]);
+        updateSec($(thi).find("p").text(), descs[thID], images[thID], links[thID]);
     }
 
 
