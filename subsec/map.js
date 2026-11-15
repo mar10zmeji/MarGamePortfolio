@@ -55,21 +55,28 @@ function updateSec(mapN, mapD, mapArr, link) {
     $("#desc").text(mapD);
     $("#gal").append(mapArr);
     if (link != "https://www.roblox.com/games/81206146874118" && link != "") {
-         $("#link").attr("href", link);
-         $("#link").text("Playthrough");
+        $("#link").attr("href", link);
+        $("#link").text("Playthrough");
     }
     else if (link == "https://www.roblox.com/games/81206146874118") {
         $("#link").attr("href", link);
         $("#link").text("Game Link");
     }
-   
-    gallery = $("#gal").children();
-    console.log(gallery);
-    $(gallery).on("click", function () {
-        console.log(gallery);
-        $("#gal").find(".zoomed").toggleClass("zoomed");
 
-        $(this).toggleClass("zoomed");
+    gallery = $("#gal").children();
+    $(gallery).on("click", function () {
+        if ($(this).hasClass("zoomed")) {
+            $(this).toggleClass("zoomed");
+
+        }
+        else {
+            $("#gal").find(".zoomed").toggleClass("zoomed");
+
+            $(this).toggleClass("zoomed");
+
+        }
+
+
     })
 
 };
