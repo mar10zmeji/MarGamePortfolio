@@ -114,4 +114,5 @@ li {
     border-radius: 5%;
     box-shadow: 10px 10px rgb(27, 34, 71);
 }
+#currentP p b{font-size: larger;}
 #nnRun {display: flex; gap: 10px; overflow-x: scroll; height: 250px;}
