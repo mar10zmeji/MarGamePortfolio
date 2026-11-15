@@ -106,7 +106,7 @@ li {
     border-width: 10px;
 }
 
-#currentP {
+#curP {
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     padding: 20px;
     margin: 20px;
@@ -114,5 +114,14 @@ li {
     border-radius: 5%;
     box-shadow: 10px 10px rgb(27, 34, 71);
 }
-#currentP p b{font-size: larger;}
-#nnRun {display: flex; gap: 10px; overflow-x: scroll; height: 250px;}
+
+#curP p b {
+    font-size: larger;
+}
+
+#nnRun {
+    display: flex;
+    gap: 10px;
+    overflow-x: scroll;
+    height: 250px;
+}
