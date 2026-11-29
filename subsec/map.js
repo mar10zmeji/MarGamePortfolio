@@ -16,7 +16,7 @@ let descs = {
 };
 
 let images = {
-    irid: "<img src='../images/ii1.png'><img src='../images/ii2.png'><img src='../images/ii3.png'><img src='../images/ii4.png'><img src='../images/iiEv.gif'><img src='../images/iiB.png'>",
+    irid: "<img src='../images/ii1.png'><img src='../images/ii2.png'><img src='../images/ii3.png'><img src='../images/ii4.png'><img src='../images/iiEv.gif'><img src='../images/ii5.png'><img src='../images/iiB.png'>",
     bot: "<img src='../images/bot1.png'><img src='../images/bot2.png'><img src='../images/botEv2.gif'><img src='../images/bot3.png'><img src='../images/bot4.png'><img src='../images/bot5.png'><img src='../images/botEv.gif'><img src='../images/botN.png'><img src='../images/botS.png'>",
     avm: "<img src='../images/avm1.png'><img src='../images/avm2.png'><img src='../images/avm3.png'><img src='../images/avm4.png'><img src='../images/avm5.png'><img src='../images/avm6.png'><img src='../images/avm7.png'>",
     castle: "<img src='../images/ct1.png'><img src='../images/ct2.png'><img src='../images/ct3.png'><img src='../images/ct4.png'><img src='../images/ctSun.gif'>",
@@ -31,7 +31,7 @@ let images = {
 };
 
 let links = {
-    irid: "https://youtu.be/PqMuUkwSvZI?t=30",
+    irid: "https://youtu.be/RfQl9r24n3E",
     bot: "https://youtu.be/-qdmtKWj9AI?t=8",
     avm: "https://youtu.be/ffpVHKWHQhs",
     castle: "",
